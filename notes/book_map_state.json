@@ -1,0 +1,52 @@
+{
+  "themeMode": "tactical_dark",
+  "isPaperMode": false,
+  "activeBook": "book_2",
+  "activeTab": "settings",
+  "chapterFilter": "all",
+  "selectedChattanoogaId": "lookout",
+  "selectedFloorIdx": 0,
+  "chapterNotes": {},
+  "book2ChapterNotes": {},
+  "scratchpad": "• Book Vibe: Laid-back episodic monster & O.O.P. chapters.\n• Core Mystery: Getting 18yo Astro home from between universes.\n• Sisiutl Twist: The serpent was protecting everyone because of the Sinking Threshold Talisman.\n• Chattanooga Callback: Check lookout spots for The House!",
+  "book2Scratchpad": "• Working Title: The Second Knock [DRAFT]\n• Tape Fourteen: Prime pulses (3-1-3-2) across Montana, eastern Ohio, and the Pacific coast.\n• Road-Trip Tone: Same blue-collar F-3 / F-4 energy—now facing organized Alt engineers & A.S.S. Cleaners.",
+  "selectedCharacterId": "tony",
+  "characterNotes": {},
+  "selectedAnomalyId": "custom_sop_1796585214906745",
+  "anomalyNotes": {},
+  "characterOverrides": {},
+  "anomalyOverrides": {},
+  "chapterOverrides": {},
+  "customChapters": [],
+  "customAnomalies": [
+    {
+      "id": "custom_sop_1796585214906745",
+      "fileCode": "SOP-TYPE-III // 11",
+      "shortName": "Royal Freight Annex",
+      "name": "Royal City Agricultural Warehouse No. 4 (Entangled Annex)",
+      "classification": "Type-III Coupled Site // Quantum-Tethered",
+      "category": "sop",
+      "stampLabel": "LIVE TETHER",
+      "stampIsAlert": true,
+      "books": [
+        "book_2"
+      ],
+      "vibe": "A dusty Eastern Washington produce warehouse whose poured concrete floor shares plumbing knocks, static charge, and lost socket wrenches with The House's basement two thousand miles away.",
+      "infobox": {
+        "Boundary Type": "Non-Local Entangled Mirror (Foundation-Coupled)",
+        "Location": "Royal City, Grant County, Washington (Linked to Sub-Level 4, Chattanooga)",
+        "Status": "Quarantined // Analog-Damped"
+      },
+      "overview": "A 1954 corrugated-steel agricultural cold-storage warehouse off State Route 26 in Royal City, Washington, exhibiting persistent macroscopic quantum entanglement with The House's Sub-Level 4 vault corridor. A.S.S. flagged the property after a routine Chattanooga boiler purge caused an unexplained steam blowback inside an empty Washington apple cooler 2,180 miles away. Tony Edwin and Karry Dam traced the sympathetic coupling to the annex's original loading-bay slab, which rings at the exact resonant frequency of The House's 1832 stonework.",
+      "behavior": "Mechanical vibrations, barometric shifts, and dropped ferric tools inside Loading Bay 2 transfer instantaneously to Sub-Level 4 with zero travel lag and near-total kinetic fidelity. During sharp regional pressure drops—or when nearby freight vibrations echo a 3-1-3-2 cadence—small unanchored items left inside the chalked western pallet grid physically swap positions with objects resting on the Chattanooga receiving cart. Solid-state electronics refuse to function within forty feet of the dock, locking onto Chattanooga local time and barometric readings before blowing their capacitors.",
+      "containment": "Under Standing Order 09-A, Loading Bay 2 is ringed with braided copper grounding straps seated on ceramic insulators, and all field mechanics must keep hand tools clipped to hemp lanyards to prevent accidental cross-country swaps. Tether drift is monitored strictly via matched brass Bourdon pressure gauges and a clockwork drum seismograph bolted directly into the concrete apron.",
+      "fieldLog": [
+        "[06/14 // SHIFT B — EDWIN] Dropped my 9/16-inch brass wrench on Bay 2; Ckronos rang the motel switchboard ten minutes later to report it landed in his mop bucket in Chattanooga. Laying down thick rubber matting before we ship him the whole truck.",
+        "[06/15 // 03:14 HRS — DAM] The clockwork seismograph logged a clean 3-1-3-2 knock coming up through the loading slab, but Chattanooga swears Sub-Level 4 was dead quiet. Someone else is tapping the middle of this wire."
+      ],
+      "secret": "Metallurgical core tests prove the 1954 footing was no accident—an Alt engineering crew deliberately cast the warehouse rebar from salvaged Chattanooga foundry iron to build a covert West Coast backdoor into The House. If the tether widens during a Second Knock event, the loading bay could operate as an unguarded freight elevator straight past the Room 00 wards.",
+      "ckronosNote": "While I am mildly appreciative of the crisp Washington apple that materialized beside my ledger this morning, I must insist Mr. Edwin cease treating Sub-Level 4 as a pneumatic tube for his misplaced sockets. One does not care to fish greasy hardware from the mop pail before half past six. — C."
+    }
+  ],
+  "pinnedNavTabIds": []
+}
