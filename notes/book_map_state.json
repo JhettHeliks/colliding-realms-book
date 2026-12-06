@@ -1,8 +1,8 @@
 {
   "themeMode": "tactical_dark",
   "isPaperMode": false,
-  "activeBook": "book_2",
-  "activeTab": "settings",
+  "activeBook": "book_1",
+  "activeTab": "bookmap",
   "chapterFilter": "all",
   "selectedChattanoogaId": "lookout",
   "selectedFloorIdx": 0,
