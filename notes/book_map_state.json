@@ -2,7 +2,7 @@
   "themeMode": "tactical_dark",
   "isPaperMode": false,
   "activeBook": "book_1",
-  "activeTab": "settings",
+  "activeTab": "bookmap",
   "chapterFilter": "all",
   "selectedChattanoogaId": "lookout",
   "selectedFloorIdx": 0,
@@ -62,7 +62,7 @@
       "speakerKey": "tony edwin",
       "displayName": "Tony Edwin",
       "geminiVoice": "Algenib",
-      "elevenLabsVoiceId": "1jYktzC9uPcryzpRJiih",
+      "elevenLabsVoiceId": "ERyJgamYYly2BKl4Tx28",
       "elevenLabsVoiceName": "Colliding Realms - Tony (Narrator)",
       "actingPrompt": "Tired, practical mechanic trying to keep the lights on."
     },
@@ -160,6 +160,14 @@
       "geminiVoice": "Sadaltager",
       "elevenLabsVoiceId": "vlZWUGKObCP8SaZ2pLz0",
       "elevenLabsVoiceName": "Colliding Realms - Lew",
+      "actingPrompt": ""
+    },
+    "speaker": {
+      "speakerKey": "speaker",
+      "displayName": "speaker",
+      "geminiVoice": "Sadachbia",
+      "elevenLabsVoiceId": "zQzvQBubVkDWYuqJYMFn",
+      "elevenLabsVoiceName": "B. Hardscrabble Oxley",
       "actingPrompt": ""
     }
   }
