@@ -1,0 +1,333 @@
+{
+  "id": "book_1_ch01_v1",
+  "bookId": "book_1",
+  "chapterNum": 1,
+  "versionLabel": "v1",
+  "deviceLabel": "Windows PC",
+  "platform": "windows",
+  "provider": "elevenlabs",
+  "modelId": "eleven_v4_turbo",
+  "mode": "single",
+  "createdAt": "2026-12-06T16:11:47.992946",
+  "durationMs": 188946,
+  "fileSizeBytes": 3023140,
+  "fileExt": "mp3",
+  "remoteRepoPath": "audio/book_1/ch_01_v1.mp3",
+  "syncedToGitHub": true,
+  "estimatedCostLabel": "~1,402 cr ($0.11)",
+  "sourceHash": "4863a7f33e4db2c7",
+  "voiceCastSnapshot": {
+    "Narrator": "Arthur – American Male Narrator"
+  },
+  "turns": [
+    {
+      "index": 0,
+      "speaker": "Narrator",
+      "text": "Chapter One: The Long Route",
+      "startMs": 0,
+      "endMs": 1846
+    },
+    {
+      "index": 1,
+      "speaker": "Tony Edwin",
+      "text": "Jesus... another ghost boat for the triangle?",
+      "actingCue": "dry, annoyed, unsurprised",
+      "startMs": 1846,
+      "endMs": 4923
+    },
+    {
+      "index": 2,
+      "speaker": "Narrator",
+      "text": "Tony said. His tone was dry, annoyed, but not surprised. He hoisted two soda bibs onto a red cart.",
+      "startMs": 4923,
+      "endMs": 11624
+    },
+    {
+      "index": 3,
+      "speaker": "Jimmy",
+      "text": "It's not like we didn't expect it,",
+      "actingCue": "easygoing, matter-of-fact",
+      "startMs": 11624,
+      "endMs": 13949
+    },
+    {
+      "index": 4,
+      "speaker": "Narrator",
+      "text": "Jimmy said, adjusting his beanie over his grey hair and neatly trimmed beard.",
+      "startMs": 13949,
+      "endMs": 19214
+    },
+    {
+      "index": 5,
+      "speaker": "Jimmy",
+      "text": "Look on the bright side, it's going to make the day a bit easier. You know what I mean.",
+      "actingCue": "encouraging, casual",
+      "startMs": 19214,
+      "endMs": 25163
+    },
+    {
+      "index": 6,
+      "speaker": "Tony Edwin",
+      "text": "No warehouse duty! Jimmy, don't be playing with me. I can't wait to get home and crack a cold beer,",
+      "actingCue": "excited, relieved",
+      "startMs": 25163,
+      "endMs": 31933
+    },
+    {
+      "index": 7,
+      "speaker": "Narrator",
+      "text": "Tony said, dropping the last box into place.",
+      "startMs": 31933,
+      "endMs": 34942
+    },
+    {
+      "index": 8,
+      "speaker": "Narrator",
+      "text": "The break room door swung open, and Derick stepped out from the hallway by the manager’s office. He was wearing his usual purple polo, black trousers, and safety glasses with the purple stripe running down the frames.",
+      "startMs": 34942,
+      "endMs": 49780
+    },
+    {
+      "index": 9,
+      "speaker": "Derick",
+      "text": "Tony, you're rolling with Trent and Keith today,",
+      "actingCue": "calling out briskly",
+      "startMs": 49780,
+      "endMs": 53062
+    },
+    {
+      "index": 10,
+      "speaker": "Narrator",
+      "text": "Derick called out.",
+      "startMs": 53062,
+      "endMs": 54293
+    },
+    {
+      "index": 11,
+      "speaker": "Narrator",
+      "text": "Jimmy let out a low chuckle.",
+      "startMs": 54293,
+      "endMs": 56208
+    },
+    {
+      "index": 12,
+      "speaker": "Jimmy",
+      "text": "Looks like you aren't running the triangle today after all, man. Lucky you.",
+      "actingCue": "chuckling, teasing",
+      "startMs": 56208,
+      "endMs": 61337
+    },
+    {
+      "index": 13,
+      "speaker": "Tony Edwin",
+      "text": "What am I doing then?",
+      "actingCue": "curious, slightly wary",
+      "startMs": 61337,
+      "endMs": 62773
+    },
+    {
+      "index": 14,
+      "speaker": "Narrator",
+      "text": "Tony asked. He walked over to the dry-erase whiteboard and squinted at the route assignments. A heavy sigh escaped him.",
+      "startMs": 62773,
+      "endMs": 70910
+    },
+    {
+      "index": 15,
+      "speaker": "Tony Edwin",
+      "text": "Oh boy. It's gonna be a long day.",
+      "actingCue": "resigned, heavy sigh",
+      "startMs": 70910,
+      "endMs": 73167
+    },
+    {
+      "index": 16,
+      "speaker": "Narrator",
+      "text": "Anacortes.",
+      "actingCue": "flat, weighty",
+      "startMs": 73167,
+      "endMs": 73851
+    },
+    {
+      "index": 17,
+      "speaker": "Jimmy",
+      "text": "I remember when you first did that route with me,",
+      "actingCue": "grinning, nostalgic",
+      "startMs": 73851,
+      "endMs": 77202
+    },
+    {
+      "index": 18,
+      "speaker": "Narrator",
+      "text": "Jimmy said with a grin.",
+      "startMs": 77202,
+      "endMs": 78775
+    },
+    {
+      "index": 19,
+      "speaker": "Jimmy",
+      "text": "It's not too bad...",
+      "actingCue": "lighthearted, trailing off",
+      "startMs": 78775,
+      "endMs": 80074
+    },
+    {
+      "index": 20,
+      "speaker": "Tony Edwin",
+      "text": "Just long,",
+      "actingCue": "dry, finishing his thought",
+      "startMs": 80074,
+      "endMs": 80758
+    },
+    {
+      "index": 21,
+      "speaker": "Narrator",
+      "text": "Tony finished for him.",
+      "startMs": 80758,
+      "endMs": 82262
+    },
+    {
+      "index": 22,
+      "speaker": "Jimmy",
+      "text": "Well, at least you won't be stuck doing warehouse grunt work all afternoon,",
+      "actingCue": "helpful, reassuring",
+      "startMs": 82262,
+      "endMs": 87391
+    },
+    {
+      "index": 23,
+      "speaker": "Narrator",
+      "text": "Jimmy offered.",
+      "startMs": 87391,
+      "endMs": 88348
+    },
+    {
+      "index": 24,
+      "speaker": "Jimmy",
+      "text": "You make the run, drop the freight, come back, and clock out.",
+      "actingCue": "casual, upbeat",
+      "startMs": 88348,
+      "endMs": 92519
+    },
+    {
+      "index": 25,
+      "speaker": "Tony Edwin",
+      "text": "And it's Thursday,",
+      "actingCue": "muttering quietly",
+      "startMs": 92519,
+      "endMs": 93750
+    },
+    {
+      "index": 26,
+      "speaker": "Narrator",
+      "text": "Tony muttered, heading back toward the line to stage the rest of the order.",
+      "startMs": 93750,
+      "endMs": 98879
+    },
+    {
+      "index": 27,
+      "speaker": "Tony Edwin",
+      "text": "Payday. Just one shift left after this.",
+      "actingCue": "muttering, self-encouraging",
+      "startMs": 98879,
+      "endMs": 101546
+    },
+    {
+      "index": 28,
+      "speaker": "Narrator",
+      "text": "Lew walked up with the route paperwork in hand. His bright yellow and black camo safety vest stood out against his ginger hair and beard.",
+      "startMs": 101546,
+      "endMs": 110914
+    },
+    {
+      "index": 29,
+      "speaker": "Lew",
+      "text": "Derick is getting the pallets onto the truck now,",
+      "actingCue": "brisk, businesslike",
+      "startMs": 110914,
+      "endMs": 114265
+    },
+    {
+      "index": 30,
+      "speaker": "Narrator",
+      "text": "Lew said.",
+      "startMs": 114265,
+      "endMs": 114880
+    },
+    {
+      "index": 31,
+      "speaker": "Lew",
+      "text": "We need you three on the road quick. Everything on the manifest is checked off. That red cart is the only thing left back there, just a few leftovers that wouldn't fit on the pallets. Grab it and head out. Keith is driving.",
+      "actingCue": "direct, urgent",
+      "startMs": 114880,
+      "endMs": 130129
+    },
+    {
+      "index": 32,
+      "speaker": "Narrator",
+      "text": "Lew paused, checking the dispatch clipboard.",
+      "startMs": 130129,
+      "endMs": 133138
+    },
+    {
+      "index": 33,
+      "speaker": "Lew",
+      "text": "Not totally sure what’s going on up there, but we got an email from someone on the boat saying things are getting weird on the dock. We didn't get details. Just make the delivery.",
+      "actingCue": "uncertain, slightly guarded",
+      "startMs": 133138,
+      "endMs": 145378
+    },
+    {
+      "index": 34,
+      "speaker": "Tony Edwin",
+      "text": "Copy that, Hossman,",
+      "actingCue": "easy, acknowledging",
+      "startMs": 145378,
+      "endMs": 146677
+    },
+    {
+      "index": 35,
+      "speaker": "Narrator",
+      "text": "Tony said.",
+      "startMs": 146677,
+      "endMs": 147359
+    },
+    {
+      "index": 36,
+      "speaker": "Narrator",
+      "text": "Tony rolled the red cart up to the liftgate, hoisted it into the box, gave a sticky ratchet pawl a practiced tweak—leftover instinct from six years wrenching on fleet diesel bays before moving to route trucks—and ran the strap tight. He slammed the roll door down, locked the gate, and hopped into the cab. Keith was already in the driver’s seat with Trent crammed in the middle.",
+      "startMs": 147359,
+      "endMs": 171645
+    },
+    {
+      "index": 37,
+      "speaker": "Tony Edwin",
+      "text": "Alright boys,",
+      "actingCue": "cheerful, wry",
+      "startMs": 171645,
+      "endMs": 172478
+    },
+    {
+      "index": 38,
+      "speaker": "Narrator",
+      "text": "Tony said, shutting the door against the morning chill.",
+      "startMs": 172478,
+      "endMs": 176002
+    },
+    {
+      "index": 39,
+      "speaker": "Tony Edwin",
+      "text": "Let's not work too hard today.",
+      "actingCue": "joking, easygoing",
+      "startMs": 176002,
+      "endMs": 177924
+    },
+    {
+      "index": 40,
+      "speaker": "Narrator",
+      "text": "Keith fired the diesel engine, tapped two quick warning blasts on the air horn, and pulled out of the yard. The two-and-a-half-hour crawl to Anacortes had officially begun.",
+      "startMs": 177924,
+      "endMs": 188946
+    }
+  ]
+}
