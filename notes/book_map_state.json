@@ -48,5 +48,119 @@
       "ckronosNote": "While I am mildly appreciative of the crisp Washington apple that materialized beside my ledger this morning, I must insist Mr. Edwin cease treating Sub-Level 4 as a pneumatic tube for his misplaced sockets. One does not care to fish greasy hardware from the mop pail before half past six. — C."
     }
   ],
-  "pinnedNavTabIds": []
+  "pinnedNavTabIds": [],
+  "voiceCast": {
+    "narrator": {
+      "speakerKey": "narrator",
+      "displayName": "Narrator",
+      "geminiVoice": "Charon",
+      "elevenLabsVoiceId": "C1npRmjB19a6yNkEucvx",
+      "elevenLabsVoiceName": "Arthur – American Male Narrator",
+      "actingPrompt": "Grounded, dry blue-collar urban-fantasy narration."
+    },
+    "tony edwin": {
+      "speakerKey": "tony edwin",
+      "displayName": "Tony Edwin",
+      "geminiVoice": "Algenib",
+      "elevenLabsVoiceId": "1jYktzC9uPcryzpRJiih",
+      "elevenLabsVoiceName": "Colliding Realms - Tony (Narrator)",
+      "actingPrompt": "Tired, practical mechanic trying to keep the lights on."
+    },
+    "karry dam": {
+      "speakerKey": "karry dam",
+      "displayName": "Karry Dam",
+      "geminiVoice": "Orus",
+      "elevenLabsVoiceId": "H8d2TF6TZ9ZsnM1qZ9YT",
+      "elevenLabsVoiceName": "Colliding Realms - The Tuxedo Man",
+      "actingPrompt": "Dry British-Canadian deadpan, understated and precise."
+    },
+    "ckronos": {
+      "speakerKey": "ckronos",
+      "displayName": "Ckronos",
+      "geminiVoice": "Algieba",
+      "elevenLabsVoiceId": "NaMUH1vcebhHvD4z3Lku",
+      "elevenLabsVoiceName": "Asher James - Deep smooth hero for novels",
+      "actingPrompt": "Quietly ominous bureaucratic authority."
+    },
+    "astro": {
+      "speakerKey": "astro",
+      "displayName": "Astro",
+      "geminiVoice": "Puck",
+      "elevenLabsVoiceId": "lMILJ9d29MrRXy9BIgcz",
+      "elevenLabsVoiceName": "Christian - Erotica Romance Narrator",
+      "actingPrompt": "Eighteen-year-old earnest, slightly off-kilter energy."
+    },
+    "dr. margaret": {
+      "speakerKey": "dr. margaret",
+      "displayName": "Dr. Margaret",
+      "geminiVoice": "Gacrux",
+      "elevenLabsVoiceId": "qSeXEcewz7tA0Q0qk9fH",
+      "elevenLabsVoiceName": "Victoria - Warm & Relatable Narrator",
+      "actingPrompt": "Measured, clinical, crisp field-scientist cadence."
+    },
+    "lisa": {
+      "speakerKey": "lisa",
+      "displayName": "Lisa",
+      "geminiVoice": "Kore",
+      "elevenLabsVoiceId": "2YCRnvm7H0RiBbrrpyJc",
+      "elevenLabsVoiceName": "Colliding Realms - ǂKae",
+      "actingPrompt": "Direct, composed, no-nonsense."
+    },
+    "julian": {
+      "speakerKey": "julian",
+      "displayName": "Julian",
+      "geminiVoice": "Rasalgethi",
+      "elevenLabsVoiceId": "7p1Ofvcwsv7UBPoFNcpI",
+      "elevenLabsVoiceName": "Julian - deep rich mature British voice",
+      "actingPrompt": "Analytical, sharp, slightly guarded."
+    },
+    "keith": {
+      "speakerKey": "keith",
+      "displayName": "Keith",
+      "geminiVoice": "Umbriel",
+      "elevenLabsVoiceId": "KgntRum3k4oJcaWf0PpJ",
+      "elevenLabsVoiceName": "Colliding Realms - Keith",
+      "actingPrompt": "Easy-going, gravelly coworker."
+    },
+    "trent": {
+      "speakerKey": "trent",
+      "displayName": "Trent",
+      "geminiVoice": "Zubenelgenubi",
+      "elevenLabsVoiceId": "eTAVAmIVMe5rPVVl7gR5",
+      "elevenLabsVoiceName": "Colliding Realms - Trent",
+      "actingPrompt": "Casual, wry field banter."
+    },
+    "garry": {
+      "speakerKey": "garry",
+      "displayName": "Garry",
+      "geminiVoice": "Achird",
+      "elevenLabsVoiceId": "Bj9UqZbhQsanLzgalpEG",
+      "elevenLabsVoiceName": "Austin Knox V3 - Good ol' Texas boy, sure,  but he's carryin' the whole history of Texas with him",
+      "actingPrompt": "Friendly, plainspoken crew member."
+    },
+    "derick": {
+      "speakerKey": "derick",
+      "displayName": "derick",
+      "geminiVoice": "Vindemiatrix",
+      "elevenLabsVoiceId": "MiFGXUpMiEks8I0EauQL",
+      "elevenLabsVoiceName": "Colliding Realms - Derick",
+      "actingPrompt": ""
+    },
+    "jimmy": {
+      "speakerKey": "jimmy",
+      "displayName": "jimmy",
+      "geminiVoice": "Enceladus",
+      "elevenLabsVoiceId": "nNeqK6YYlrFeyql84vkE",
+      "elevenLabsVoiceName": "Colliding Realms - Jimmy",
+      "actingPrompt": ""
+    },
+    "lew": {
+      "speakerKey": "lew",
+      "displayName": "lew",
+      "geminiVoice": "Sadaltager",
+      "elevenLabsVoiceId": "vlZWUGKObCP8SaZ2pLz0",
+      "elevenLabsVoiceName": "Colliding Realms - Lew",
+      "actingPrompt": ""
+    }
+  }
 }
