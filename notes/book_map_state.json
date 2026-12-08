@@ -1,7 +1,7 @@
 {
   "themeMode": "tactical_dark",
   "isPaperMode": false,
-  "activeBook": "book_2",
+  "activeBook": "book_1",
   "activeTab": "bookmap",
   "chapterFilter": "all",
   "selectedChattanoogaId": "lookout",
@@ -53,7 +53,7 @@
     "narrator": {
       "speakerKey": "narrator",
       "displayName": "Narrator",
-      "geminiVoice": "Charon",
+      "geminiVoice": "Puck",
       "elevenLabsVoiceId": "C1npRmjB19a6yNkEucvx",
       "elevenLabsVoiceName": "Arthur – American Male Narrator",
       "actingPrompt": "Grounded, dry blue-collar urban-fantasy narration."
